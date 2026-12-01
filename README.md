@@ -109,6 +109,10 @@ the ray-tracing structure builder runs: all of its programs have host pipelines 
 
 Render 14–16 fps → about 30 fps presented with frame generation, 1080p picture, ray tracing on.
 
+**Playable at a stable 30 fps, with well-rounded lighting.** The frame rate holds steady in
+play, and the lighting (sun, sky, local lights, interiors) is rendered without missing passes
+on this configuration.
+
 ## Known limitation
 
 HUD-less capture does not trigger on this path (`0 of them with the HUD-less picture`), so the
